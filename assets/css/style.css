@@ -292,6 +292,7 @@ a:hover {
 
 .exp-item {
   flex: 1;
+  align-self: stretch;
   min-width: 140px;
   padding: 0.7rem 0.8rem;
   background: var(--bg-alt);
@@ -309,6 +310,14 @@ a:hover {
 .exp-item--active {
   border-color: var(--accent);
   background: var(--tag-bg);
+}
+
+.exp-logo {
+  display: block;
+  width: 32px;
+  height: 32px;
+  margin: 0 auto 0.4rem;
+  object-fit: contain;
 }
 
 .exp-company {
